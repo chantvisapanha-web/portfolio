@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Beautiful Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">My Portfolio</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text animate-slide-in-left">
+                    <h2>Hello, I'm CHant</h2>
+                    <p class="subtitle">Full-Stack Developer | Building Stunning Web Experiences</p>
+                    <a href="#projects" class="cta-btn">Explore My Work</a>
+                </div>
+                <div class="hero-image animate-slide-in-right">
+                    <img src="/image/pic1.jpg" alt="Profile Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="animate-slide-in-bottom">About Me</h2>
+            <div class="about-content animate-slide-in-bottom" style="animation-delay: 0.2s;">
+                <p>I'm a passionate full-stack developer with a knack for creating responsive, user-friendly websites.
+                    My expertise spans HTML, CSS, JavaScript, and modern frameworks, with a focus on clean code and
+                    elegant design.</p>
+                <div class="skills">
+                    <span class="skill animate-pop">HTML5</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.1s;">CSS3</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.2s;">JavaScript</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.3s;">React</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.4s;">Node.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="animate-slide-in-bottom">My Projects</h2>
+            <div class="project-grid">
+                <div class="project-card animate-slide-in-bottom" style="animation-delay: 0.1s;">
+                    <img src="/image/project1_css.png" alt="CSS Project">
+                    <h3>Project One</h3>
+                    <p>A responsive e-commerce website styled with advanced CSS.</p>
+                    <a href="#" class="project-link">View Project</a>
+                </div>
+                <div class="project-card animate-slide-in-bottom" style="animation-delay: 0.2s;">
+                    <img src="image/project3_html.png" alt="JavaScript Project">
+                    <h3>Project Two</h3>
+                    <p>An interactive task manager using JavaScript and WebSocket.</p>
+                    <a href="#" class="project-link">View Project</a>
+                </div>
+                <div class="project-card animate-slide-in-bottom" style="animation-delay: 0.3s;">
+                    <img src="image/project3_html.png" alt="HTML Project">
+                    <h3>Project Three</h3>
+                    <p>A semantic HTML-based portfolio with modern design.</p>
+                    <a href="#" class="project-link">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="animate-slide-in-bottom">Get in Touch</h2>
+            <p class="animate-slide-in-bottom" style="animation-delay: 0.2s;">Let's collaborate on your next project!
+            </p>
+            <form id="contact-form" class="animate-slide-in-bottom" style="animation-delay: 0.3s;">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="cta-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 [Your Name]. Crafted with passion. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link animate-pop">GitHub</a>
+                <a href="#" class="social-link animate-pop" style="animation-delay: 0.1s;">LinkedIn</a>
+                <a href="#" class="social-link animate-pop" style="animation-delay: 0.2s;">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
